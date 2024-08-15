@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout  xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".loginActivity"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:background="#f0f0f0"
+    android:backgroundTint="#FFFFFF"
+    android:clickable="true"
+    android:focusableInTouchMode="true">
+
+
+    <RelativeLayout style="@style/parent">
+
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentTop="true"
+            android:weightSum="12">
+
+            <LinearLayout
+                style="@style/parent"
+                android:layout_weight="3"
+                android:background="@drawable/login_shape_bk"
+                android:orientation="vertical">
+
+                <ImageView
+                    style="@style/parent"
+                    android:background="@drawable/ic_login_bk"
+                    android:contentDescription="login background" />
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_alignParentTop="true"
+            android:layout_marginLeft="30dp"
+            android:layout_marginTop="40dp"
+            android:layout_marginRight="30dp"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/headerText"
+                android:layout_gravity="center"
+                android:layout_marginTop="40dp"
+                android:text="Bigool" />
+
+
+            <androidx.cardview.widget.CardView
+                style="@style/loginCard"
+                android:layout_gravity="center"
+                android:layout_marginTop="@dimen/loginViewsMargin"
+                android:layout_marginBottom="@dimen/loginViewsMargin"
+                android:background="@color/whiteCardColor"
+                android:elevation="5dp"
+                app:cardCornerRadius="@dimen/loginCardRadius">
+
+                <LinearLayout
+                    style="@style/linearParent"
+                    android:layout_gravity="center"
+                    android:background="#FFFFFF"
+                    android:backgroundTint="#E9FBFF"
+                    android:padding="@dimen/loginViewsMargin">
+
+                    <TextView
+                        style="@style/headerTextPrimary"
+                        android:layout_marginTop="@dimen/loginViewsMargin"
+                        android:text="Login" />
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="start"
+                        android:layout_marginTop="10dp"
+                        android:text=""
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="@dimen/newsMoreTextSize" />
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/textInputEmail"
+                        style="@style/parent"
+                        android:layout_marginTop="@dimen/loginViewsMargin"
+                        android:hint="Username"
+                        android:textColorHint="@color/primaryTextColor"
+                        android:visibility="visible">
+
+                        <EditText
+                            android:id="@+id/etEmail"
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:backgroundTint="@color/white"
+                            android:focusable="true"
+                            android:foregroundTint="@color/primaryTextColor"
+                            android:inputType="textEmailAddress"
+                            android:maxLines="1"
+                            android:shadowColor="#000000"
+                            android:textColor="#000000"
+                            android:textColorHint="@color/primaryTextColor"
+                            android:textSize="16sp"
+                            android:visibility="visible"
+                            tools:visibility="visible" />
+
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <!--                    <TextView-->
+                    <!--                        style="@style/viewParent"-->
+                    <!--                        android:layout_gravity="start"-->
+                    <!--                        android:layout_marginTop="10dp"-->
+                    <!--                        android:text=""-->
+                    <!--                        android:textColor="@color/primaryTextColor"-->
+                    <!--                        android:textSize="@dimen/newsMoreTextSize" />-->
+
+
+                    <com.google.android.material.textfield.TextInputLayout
+                        android:id="@+id/textInputPassword"
+                        style="@style/parent"
+                        android:layout_marginTop="@dimen/loginViewsMargin"
+                        android:hint="Password"
+                        android:textColorHint="@color/primaryTextColor"
+                        android:visibility="visible">
+
+                        <EditText
+                            android:id="@+id/etPassword"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/white"
+                            android:focusable="true"
+                            android:foregroundTint="@color/primaryTextColor"
+                            android:inputType="textPassword"
+                            android:maxLines="1"
+                            android:shadowColor="@color/primaryTextColor"
+                            android:textColor="#000000"
+                            android:textColorHint="@color/primaryTextColor"
+                            android:textSize="16sp"
+                            android:visibility="visible"
+                            tools:visibility="visible" />
+                    </com.google.android.material.textfield.TextInputLayout>
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginTop="10dp"
+                        android:text=""
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="@dimen/newsMoreTextSize" />
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="end"
+                        android:layout_marginTop="10dp"
+                        android:onClick="viewForgotPAssword"
+                        android:text="Forgot Password?"
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="@dimen/newsMoreTextSize"
+                        tools:ignore="OnClick,UsingOnClickInXml" />
+
+
+                    <androidx.appcompat.widget.AppCompatButton
+                        android:id="@+id/cirLoginButton"
+                        style="@style/loginButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginTop="@dimen/loginViewsMargin"
+                        android:backgroundTint="#00A5FF"
+                        android:foreground="?attr/selectableItemBackgroundBorderless"
+                        android:text="Login"></androidx.appcompat.widget.AppCompatButton>
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="start"
+                        android:layout_marginTop="10dp"
+                        android:text=""
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="@dimen/newsMoreTextSize" />
+
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:onClick="bigoolCRMLogin"
+                        android:text="Bigool CRM"
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="18sp" />
+
+
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:onClick="adminLogin"
+                        android:text="Admin Login"
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="18sp" />
+
+                    <!--
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:onClick="crmBigool"
+                        android:text="Click here to open BigoolCRM"
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="18sp" />
+                        -->
+                    <TextView
+                        style="@style/viewParent"
+                        android:layout_gravity="center"
+                        android:layout_marginTop="10dp"
+                        android:onClick="privacyPolicy"
+                        android:text="Privacy Policy"
+                        android:textColor="@color/primaryTextColor"
+                        android:textSize="14sp" />
+
+                    <!--                    <TextView-->
+                    <!--                        style="@style/parent"-->
+                    <!--                        android:layout_marginTop="@dimen/loginViewsMargin"-->
+                    <!--                        android:onClick="register"-->
+                    <!--                        android:text="@string/login_signup_hint"-->
+                    <!--                        android:textAlignment="center"-->
+                    <!--                        android:textColor="@color/primaryTextColor"-->
+                    <!--                        android:textStyle="bold"-->
+                    <!--                        tools:ignore="OnClick" />-->
+
+
+                </LinearLayout>
+
+            </androidx.cardview.widget.CardView>
+
+<!--            <TextView-->
+<!--                style="@style/viewParent"-->
+<!--                android:layout_gravity="center_vertical"-->
+<!--                android:layout_marginTop="10dp"-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:text="Declaration:"-->
+<!--                android:textAlignment="viewStart"-->
+<!--                android:textColor="#808080"-->
+<!--                android:textSize="16sp"-->
+<!--                tools:ignore="RtlCompat" />-->
+
+<!--            <TextView-->
+<!--                style="@style/viewParent"-->
+<!--                android:layout_gravity="center_vertical"-->
+<!--                android:layout_marginTop="10dp"-->
+<!--                android:justificationMode="inter_word"-->
+<!--                android:text="@string/disclosure"-->
+<!--                android:textAlignment="viewStart"-->
+<!--                android:textColor="#808080"-->
+<!--                android:textSize="16sp"-->
+<!--                tools:ignore="RtlCompat" />-->
+
+
+        </LinearLayout>
+
+
+    </RelativeLayout>
+
+
+</RelativeLayout >

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+
+    <item
+        android:id="@+id/declaration"
+        android:title="Declaration" />
+
+    <item
+        android:id="@+id/privacyPolicyPopUp"
+        android:title="Privacy Policy" />
+
+    <item
+        android:id="@+id/changePasswordPopUp"
+        android:title="Change Password" />
+
+    <item
+        android:id="@+id/appBtn"
+        android:title="View Assignments" />
+
+    <item
+        android:id="@+id/logoutPopUp"
+        android:title="Logout" />
+
+
+
+
+</menu>

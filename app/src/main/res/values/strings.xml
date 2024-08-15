@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Bigool</string>
+
+    <string name="service_already_running">Service is already running</string>
+    <string name="service_start_successfully">Service started successfully</string>
+    <string name="gps_enable">GPS enable</string>
+    <string name="please_turn_on_gps">Please turn on GPS</string>
+    <string name="ok">Ok</string>
+
+    <string name="background_location_permission_message">Please grant "ALLOW ALL THE TIME" permission</string>
+    <string name="progress_detail">Progress detail Here....!!!!</string>
+
+    <string name="register">REGISTER</string>
+    <string name="login_email_hint">Email</string>
+    <string name="login_password_hint">Password</string>
+    <string name="signup_login_hint">Already have an account? Sign In</string>
+    <string name="login_signup_hint">Don\'t have an account? Sign Up</string>
+
+    <string name="try_again">Reconnect</string>
+
+    <string name="disclosure">Bigool App collects your location data to help your organization to improve productivity and boost performance even when the app is closed or not in use.</string>
+
+    <string name="privacy">By clicking Accept button, you agree to our <a href="https://bigool.in/privacypolicy.html">Privacy Policy</a></string>
+
+    <string name="nav_open">Open</string>
+    <string name="nav_close">Close</string>
+
+</resources>
