@@ -1,13 +1,15 @@
 # 📍 Bigool: Real-Time Background Location Tracking Engine & Enterprise Field Force Automation
 
 [![Android](https://img.shields.io/badge/Platform-Android-green.svg)](https://developer.android.com)
-[![Google Play](https://img.shields.io/badge/Google%20Play-500%2B%20Downloads-blue.svg)](https://play.google.com/store/apps/details?id=in.bigool.geo)
+[![Google Play](https://img.shields.io/badge/Google%20Play-1K%2B%20Downloads-blue.svg)](https://play.google.com/store/apps/details?id=in.bigool.geo)
 [![Website](https://img.shields.io/badge/Website-bigool.in-orange.svg)](https://bigool.in)
 [![Language](https://img.shields.io/badge/Language-Java-orange.svg)](https://www.java.com)
 [![Backend](https://img.shields.io/badge/Backend-PHP%20%26%20MySQL-blue.svg)](https://bigool.in)
 [![License](https://img.shields.io/badge/License-Proprietary-red.svg)](https://bigool.in)
 
-**Bigool** ([bigool.in](https://bigool.in)) is an enterprise workforce management and location telemetry platform deployed in production under **MGN DIGITECH**, currently actively serving **500+ users** on the **Google Play Store**.
+**Bigool** is an enterprise workforce management and location telemetry platform deployed in production by **MGN DIGITECH**.
+
+[Bigool website](https://bigool.in/) · [Bigool on Google Play](https://play.google.com/store/apps/details?id=in.bigool.geo) (**1K+ downloads**)
 
 ---
 
@@ -70,13 +72,6 @@
 |  +-------------------------------------------------------+  |
 +-------------------------------------------------------------+
 ```
-
----
-
-## 🌐 Official Links
-
-- **Official Website:** [https://bigool.in](https://bigool.in)
-- **Google Play Store Listing:** [Bigool on Google Play](https://play.google.com/store/apps/details?id=in.bigool.geo) (**500+ Downloads**)
 
 ---
 
